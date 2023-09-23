@@ -27,3 +27,6 @@ Event-based Semantic-aided Motion Segmentation
 
 There are some subtle differences between the training and testing codes of EVIMO and EVIMO2. Please see the code comments for details.
 
+
+All dataset data is in cassio02 my **dataset** folder
+
