@@ -2,7 +2,7 @@
 
 Event-based Semantic-aided Motion Segmentation
 
-## Usage
+# Usage
 - For the dataset EVIMO, use the code [here](https://github.com/better-flow/evimo/tree/evimo1) to regenerate the depth image with background.
 
 - For the dataset EVIMO2, use the code [here]() to generate the ground truth IMO mask for the motion segmentation task.
@@ -30,3 +30,20 @@ There are some subtle differences between the training and testing codes of EVIM
 
 All dataset data is in cassio02 my **dataset** folder
 
+# Citation
+
+When using this code, please cite our work:
+
+```
+@inproceedings{jiang:visapp2024,
+  author = {Jiang, Chenao and Moreau, Julien and Davoine, Franck},
+  title = {Event-Based Semantic-Aided Motion Segmentation},
+  booktitle = {19th International Conference on Computer Vision Theory and Applications ({VISAPP})},
+  volume = {4},
+  pages = {159--171},
+  publisher = {{SCITEPRESS}},
+  year = {2024},
+  month = Feb,
+  address = {Rome, Italy}
+}
+```
