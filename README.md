@@ -4,7 +4,7 @@ A multi-task neural network that processes event data in order to jointly output
 
 This work reaches state-of-the-art results on EVIMO and EVIMO2 datasets.
 
-Written with pytorch.
+Written with pytorch, from the previous work of [https://prg.cs.umd.edu/EV-IMO.html](https://prg.cs.umd.edu/EV-IMO.html).
 
 # Datasets
 
