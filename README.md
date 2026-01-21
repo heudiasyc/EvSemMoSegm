@@ -62,3 +62,7 @@ When using this code, please cite our work:
   address = {Rome, Italy}
 }
 ```
+
+# License
+
+Licensed under the EUPL-1.2-or-later
